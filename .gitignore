@@ -1,0 +1,56 @@
+## #######################################################################
+## Configurações do ambiente .NET (Visual Studio, Rider, VS Code)
+## #######################################################################
+
+# Pastas de compilação e saída do C#
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Arquivos de usuário e cache do Visual Studio
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Cache de ferramentas e pacotes NuGet reconstruídos
+.nuget/
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Arquivos temporários gerados pelo compilador ou testes
+*.suo
+*.user
+*.pdb
+*.aps
+*.chk
+*.ilk
+*.lib
+*.exp
+*.vshost.exe
+*.vshost.exe.manifest
+
+## #######################################################################
+## Configurações de Sistema Operacional (Windows/Mac)
+## #######################################################################
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+
+## #######################################################################
+## Regras Específicas do Seu App (Bugiganga PDF)
+## #######################################################################
+
+# Ignora as pastas de saída criadas localmente quando você testa o app
+**/PDF_DIVIDIDO/
+**/PDF_COMPRIMIDO/
+
+# Ignora qualquer arquivo PDF de teste jogado na raiz do projeto
+*.pdf
